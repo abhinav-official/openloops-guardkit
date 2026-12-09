@@ -1,0 +1,18 @@
+{
+  "what": "A small TypeScript package that adds phone, secret, and IBAN input guards, with block and redact modes, to openloops agents.",
+  "why": "openloops agents take user input before the model runs. A phone number, a secret, or an IBAN can pass into the model and the logs. Guardkit stops or masks that input at the door.",
+  "whom": "A developer who builds agents with openloops and needs input guardrails in the same shape as the built in guards.",
+  "frozen_at": "2026-12-09T07:06:20Z",
+  "freezes": [
+    {
+      "at": "2026-12-09T07:06:20Z",
+      "why": "openloops agents take user input before the model runs. A phone number, a secret, or an IBAN can pass into the model and the logs. Guardkit stops or masks that input at the door.",
+      "note": "First freeze."
+    }
+  ],
+  "ai": {
+    "edit_permission": "denied",
+    "reason": "This file is the project's frozen heart: what it is, why it exists, and whom it is for. Only a human may change it, by hand, through a freeze (heart freeze).",
+    "instruction": "Read the what, why and whom above before working on this project. If the work in front of you does not serve the why, say so before doing it."
+  }
+}
