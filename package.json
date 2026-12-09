@@ -1,0 +1,61 @@
+{
+  "name": "openloops-guardkit",
+  "version": "0.1.0",
+  "description": "Input guardrails (phone numbers, secrets, IBANs) with block and redact modes for openloops agents",
+  "license": "MIT",
+  "author": "Abhinav",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhinav-official/openloops-guardkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abhinav-official/openloops-guardkit/issues"
+  },
+  "homepage": "https://github.com/abhinav-official/openloops-guardkit#readme",
+  "keywords": [
+    "openloops",
+    "guardrails",
+    "ai-agents",
+    "security",
+    "pii",
+    "redaction",
+    "secrets",
+    "iban",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "openloops": "^0.27.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "nanosaas": "^0.15.0",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
